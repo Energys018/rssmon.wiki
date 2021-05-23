@@ -19,10 +19,10 @@ Welcome to the rssmon wiki!
 
 * docker-compose - чтобы зпустить всю эту байду, нужно написать `docker-compose up -d`, и после успешного запуска написать `docker ps` чтобы посмотреть чо там запустилось, и запустилось ли вообще. Если оно запустилось, то остается, только прописать в dns сервере имена
 * Чтобы проверить нормально ли запустился traefik нужно браузером открыть http://ip, и вы должны увидеть `404 page not found` это ответил траефик, и вроде все нормально, записываем имена в dns сервер.
-> * rssmon.traefik.home.lab - ip
-> * qbittorr.traefik.home.lab - ip
-> * dashboard.traefik.home.lab - ip
-* И браузером открываем http://rssmon.traefik.home.lab должна открыться страница с надписью ` Добро пожаловать! Главная страница `
+> * rssmon.traefik2.home.lab - ip
+> * qbittorr.traefik2.home.lab - ip
+> * dashboard.traefik2.home.lab - ip
+* И браузером открываем http://rssmon.traefik2.home.lab должна открыться страница с надписью ` Добро пожаловать! Главная страница `
 
 
 
